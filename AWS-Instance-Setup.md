@@ -10,7 +10,7 @@ _Linux/Unix, Debian 10 | 64-bit (x86) Amazon Machine Image (AMI) | Updated: 1/21
 _WordPress is the world's most popular content management platform. It includes the new Gutenberg editor and over 45,000 themes and plugins. This image is certified by Bitnami as secure, up-to-date, and packaged using industry best practices, and approved by Automattic, the experts behind WordPress._
 _More info_
 
-Login to the AWS Console and select instance types. Follow these instructions here: https://docs.bitnami.com/aws/get-started-marketplace/
+Login to the AWS Console and follow these instructions here: https://docs.bitnami.com/aws/get-started-marketplace/
 
 From here, you should have WordPress installed on your server now.
 
