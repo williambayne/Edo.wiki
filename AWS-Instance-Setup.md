@@ -11,3 +11,7 @@ _WordPress is the world's most popular content management platform. It includes 
 _More info_
 
 Login to the AWS Console and select instance types. Follow these instructions here: https://docs.bitnami.com/aws/get-started-marketplace/
+
+From here, you should have WordPress installed on your server now.
+
+Now you need to ensure you have an Elastic IP to avoid being charged extra. Follow the steps provided here: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html
